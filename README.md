@@ -11,15 +11,19 @@ app_file: index.html
 # 🚀 TaskMaster Pro
 
 [![GitHub](https://img.shields.io/badge/GitHub-Haris--Ahmed83/taskmaster--pro--advanced-blue?style=flat&logo=github)](https://github.com/Haris-Ahmed83/taskmaster-pro-advanced)
+[![GitHub Pages](https://img.shields.io/badge/GitHub-Pages-222?style=flat&logo=github)](https://haris-ahmed83.github.io/taskmaster-pro-advanced)
 [![Hugging Face](https://img.shields.io/badge/HF-Space-ffcc00?style=flat&logo=huggingface)](https://huggingface.co/spaces/Haris-83/taskmaster-pro-advanced)
-[![License](https://img.shields.io/badge/license-MIT-green)](LICENSE)
+[![Release](https://img.shields.io/github/v/release/Haris-Ahmed83/taskmaster-pro-advanced?style=flat)](https://github.com/Haris-Ahmed83/taskmaster-pro-advanced/releases)
 
 Advanced task management application with Pomodoro timer, statistics dashboard, streak tracking, and beautiful glassmorphism UI.
 
-## 🎯 Live Demo
+## 🎯 Live Demos
 
-- **Hugging Face Spaces**: [https://huggingface.co/spaces/Haris-83/taskmaster-pro-advanced](https://huggingface.co/spaces/Haris-83/taskmaster-pro-advanced)
-- **GitHub**: [https://github.com/Haris-Ahmed83/taskmaster-pro-advanced](https://github.com/Haris-Ahmed83/taskmaster-pro-advanced)
+| Platform | URL |
+|----------|-----|
+| 🌐 **GitHub Pages** | [https://haris-ahmed83.github.io/taskmaster-pro-advanced](https://haris-ahmed83.github.io/taskmaster-pro-advanced) |
+| 🚀 **Hugging Face Spaces** | [https://huggingface.co/spaces/Haris-83/taskmaster-pro-advanced](https://huggingface.co/spaces/Haris-83/taskmaster-pro-advanced) |
+| 📦 **GitHub Releases** | [https://github.com/Haris-Ahmed83/taskmaster-pro-advanced/releases](https://github.com/Haris-Ahmed83/taskmaster-pro-advanced/releases) |
 
 ## ✨ Features
 
@@ -54,11 +58,14 @@ Advanced task management application with Pomodoro timer, statistics dashboard, 
 ## 🚀 Deployment
 
 ```bash
-# Deploy to Hugging Face Spaces
-git clone https://huggingface.co/spaces/Haris-83/taskmaster-pro-advanced
+# Clone from GitHub
+git clone https://github.com/Haris-Ahmed83/taskmaster-pro-advanced.git
 
-# Or run locally
+# Open locally
 open index.html
+
+# Deploy to HF Spaces
+git clone https://huggingface.co/spaces/Haris-83/taskmaster-pro-advanced
 ```
 
 ## 📄 License
