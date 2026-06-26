@@ -1,0 +1,23 @@
+{
+  "name": "@haris-ahmed83/taskmaster-pro-advanced",
+  "version": "1.0.0",
+  "description": "Advanced Todo App with Pomodoro Timer, Statistics Dashboard, Glassmorphism UI",
+  "main": "index.html",
+  "scripts": {
+    "start": "npx serve ."
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Haris-Ahmed83/taskmaster-pro-advanced.git"
+  },
+  "keywords": ["todo", "task-manager", "pomodoro", "productivity", "glassmorphism"],
+  "author": "Muhammad Haris",
+  "license": "MIT",
+  "bugs": {
+    "url": "https://github.com/Haris-Ahmed83/taskmaster-pro-advanced/issues"
+  },
+  "homepage": "https://github.com/Haris-Ahmed83/taskmaster-pro-advanced#readme",
+  "publishConfig": {
+    "registry": "https://npm.pkg.github.com"
+  }
+}
